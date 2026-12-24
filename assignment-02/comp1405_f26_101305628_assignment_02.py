@@ -1,5 +1,5 @@
 #Student Name: Diya Hiren Shah
-#Student Number: 101305628
+#Student Number:
 
 # this imports the base module library file generated for me
 import portfolio_game_base_module_for_101305628 as game
